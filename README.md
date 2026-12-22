@@ -50,7 +50,7 @@ state      reading · breaking · rebuilding
 
 <br>
 
-nothing published yet, notes stay private until they are worth reading
+finished work appears here as public repositories, everything else stays private until it is worth reading
 
 </details>
 
